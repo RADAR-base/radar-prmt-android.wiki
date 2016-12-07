@@ -10,7 +10,7 @@ We need a SD card formatted with FAT32 file system.
 * Click Erase
 * Select **MS-DOS (FAT)** as format and **GUID Partition Map** as scheme
 * Click **Erase**
-![Disk Utility image](https://github.com/RADAR-CNS/RADAR-AndroidApplication/wiki/blob/master/images/diskutility.png)
+[/images/diskutility.png|alt=Disk Utility image]
 
 ### Installation
 * Open a terminal and run `df -h`
