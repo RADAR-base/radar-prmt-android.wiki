@@ -1,5 +1,3 @@
-# Android 6.0.1 for RADAR
-
 ## Downloading Android image
 - [Raspberry Pi 3](http://geektillithertz.com/wordpress/index.php/2016/06/26/androidpi3cpugpu-update/)
 - [UDOO](http://www.udoo.org/downloads/)
