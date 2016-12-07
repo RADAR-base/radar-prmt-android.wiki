@@ -10,7 +10,7 @@ We need a SD card formatted with FAT32 file system.
 * Click Erase
 * Select **MS-DOS (FAT)** as format and **GUID Partition Map** as scheme
 * Click **Erase**
-![Disk Utility image](https://github.com/RADAR-CNS/RADAR-AndroidApplication.wiki/blob/master/images/diskutility.png)
+![Disk Utility image](https://github.com/RADAR-CNS/RADAR-AndroidApplication/wiki/blob/master/images/diskutility.png)
 
 ### Installation
 * Open a terminal and run `df -h`
@@ -20,7 +20,7 @@ We need a SD card formatted with FAT32 file system.
 * Infer the device name raw from the partition, removing the final **s1** and adding a **r**. Therefore `/dev/disk2s2` becomes `/dev/rdisk2`
 * Write the image to the card `sudo dd bs=1m if=<img-path> of=<raw-name>`. In my case `sudo dd bs=1m if=Desktop/andrpi3-20160626.img of=/dev/rdisk2`. This command does not provide any information until the end.
 * When `dd` command terminates, eject the device running `sudo diskutil eject <raw-name>`. In my case `sudo diskutil eject /dev/rdisk2`
-![Terminal result](https://github.com/RADAR-CNS/RADAR-AndroidApplication.wiki/blob/master/images/terminalresult.png)
+![Terminal result](https://github.com/RADAR-CNS/RADAR-AndroidApplication/wiki/blob/master/images/terminalresult.png)
 
 ### Setting up the single-board computer
 * Connect at least the mouse by USB. If possible connect also a keyboard
