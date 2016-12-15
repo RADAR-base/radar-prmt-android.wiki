@@ -48,7 +48,8 @@ See the [video](https://www.youtube.com/watch?v=ddVY6OEpZlU) until 5:10 minute
 See the [video](https://www.youtube.com/watch?v=aSgQDhM84Ko)
 
 ## Sources
-* [Android iso Pi3](http://geektillithertz.com/wordpress/index.php/2016/06/26/androidpi3cpugpu-update/) 
-* [Android iso UDOO](http://www.udoo.org/downloads/) 
+* [Android 6.0.1 iso Pi3](http://geektillithertz.com/wordpress/index.php/2016/06/26/androidpi3cpugpu-update/) 
+* [Android 7.0 iso Pi3](http://geektillithertz.com/wordpress/index.php/2016/08/26/android7-raspberry-pi-3/) (does not have a stable Settings screen)
+* [Android 6.0.1 iso UDOO](http://www.udoo.org/downloads/) 
 * [Android developer repository](https://github.com/peyo-hd)
 * [Set up SD card](https://www.raspberrypi.org/documentation/installation/installing-images/mac.md)
