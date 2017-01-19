@@ -1,5 +1,5 @@
 The [UDOO standard image](Android Installation) comes with ntpd installed. To keep the time of the UDOO current, add the following to the end of `/init.rc`:
-```
+```shell
 su
 echo "service ntpd /system/xbin/ntpd -n -p 0.pool.ntp.org -p 1.pool.ntp.org -p 2.pool.ntp.org -p 3.ntp.org" >> /init.rc
 ```
