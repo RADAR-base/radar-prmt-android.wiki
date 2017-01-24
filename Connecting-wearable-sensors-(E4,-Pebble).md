@@ -18,5 +18,7 @@ On the Pebble, navigate to the main menu and scroll down to the 'RADAR-CNS' appl
 Sometimes the Android application does not recognise the Pebble immediately. In this case, press the middle button on the Pebble when the RADAR-CNS Pebble app is open. The message on the Pebble should switch from 'connecting' to 'aborted' (or visa versa). This triggers the Pebble to connect to the Android application.
 Opening and closing the Android app could also allow the Pebble to connect [TODO: check this].
 
+Note: for the pebble it can take up to 10 minutes for the heart rate and battery level to appear.
+
 # Phone sensors
 If the app is launched on a smartphone, then several smartphone sensors will activated. At the time of writing these are: acceleration, light and battery level. In the future location data, communication logs and user interaction will also be monitored.
