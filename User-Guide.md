@@ -1,5 +1,5 @@
 # Connecting devices
-[here](https://github.com/RADAR-CNS/RADAR-AndroidApplication/wiki/Connecting-wearable-sensors-(E4,-Pebble))
+[here](https://github.com/RADAR-CNS/RADAR-AndroidApplication/wiki/Connecting-wearable-devices)
 TODO: going out of range
 
 # Using the application
