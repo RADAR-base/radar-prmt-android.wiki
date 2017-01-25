@@ -1,6 +1,7 @@
 # User Interface Overview
 ![Overview](https://github.com/RADAR-CNS/RADAR-AndroidApplication/blob/dev/man/E4_pebble_connected2.png)
 
+# Interaction fields
 There are three fields with which a user can interact with the application.
 
 ## Device key input
@@ -16,9 +17,10 @@ The 'SCAN' button disconnects the current connected device and start the scan fo
 ![Patient id](https://github.com/RADAR-CNS/RADAR-AndroidApplication/blob/dev/man/patient_id_input.png)
 In this menu, the patient or group id can be entered. This id is sent with all records produced from this application and serves to identify to which patient the data belongs.
 
+# Data fields
 The other fields display information of the connected devices and the connection of the application to the server and Firebase.
 
-### Device name
+## Device name
 The name of device, including the Device key, are shown in this field.
 
 ## Sensor readings
@@ -29,5 +31,7 @@ The battery level is shown in four stages: full, 50%, low and critical.
 This column shows how many records were sent to the server for that device, for all topics. In addition this field shows how long ago the last records were sent. By default, every ten seconds the records are sent to the server.
 
 ## Server Status
+The connection status of the server can either be connected (green), disconnected (red), uploading (arrow) or upload failing (warning sign). Besides the status, this line also shows what topic is most recently uploaded and how many records were sent or whether sending has failed (e.g. when the connection timeouts). 
 
 ## Firebase Status
+For the remote configuration of global parameters, a connection to Google Firebase is required. Firebase depends on Google Services and the Google Play Store. When these apps are not installed, the application will not be able to connect to Firebase and the remote configuration will not work.
