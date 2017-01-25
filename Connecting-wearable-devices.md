@@ -9,7 +9,7 @@ If nothing happens, please check that the Empatica E4 was indeed turned on. You 
 If it does blink, but no connection has been established, please turn the E4 off and on again (long press twice).
 
 # Pebble
-The RadarCNS application should already be installed on the Pebble. For instructions see [the Readme of this repository](https://github.com/RADAR-CNS/RADAR-AndroidApplication)). 
+The RadarCNS application should already be installed on the Pebble. For instructions see [the Readme of this repository](https://github.com/RADAR-CNS/RADAR-AndroidApplication). 
 
 First, make sure that the Pebble App is running on the Android device and the Pebble is connected to the Pebble App. If the Pebble App does not connect, open the Pebble App and cancel the connection. If the status keeps saying 'Connecting', please repair the Pebble to the App (by forgetting the pairing on both the Pebble and the Android device).
 
