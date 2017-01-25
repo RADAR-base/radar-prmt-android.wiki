@@ -1,6 +1,6 @@
 When everything is set up, you can connect up to three devices to the application. Here we will explain how to use and interpret the user interface for the Empatica E4, Pebble and Phone Sensors.
 
-![Application User Interface](https://github.com/RADAR-CNS/RADAR-AndroidApplication/blob/dev/man/screen20161215_edited.png)
+![Application User Interface](images/E4_connected.png)
 
 # Empatica E4
 Wait until the green search icon appears in the Empatica E4 row. Then long press the button on the E4. The application should first show a message 'Connecting', which will change to 'Connected' and the search icon will change to a green circle. Finally, the temperature and acceleration measurements will appear. The heart rate measurement will appear after a few minutes.
@@ -14,7 +14,7 @@ The RadarCNS application should already be installed on the Pebble. For instruct
 
 First, make sure that the Pebble App is running on the Android device and the Pebble is connected to the Pebble App. If the Pebble App does not connect, open the Pebble App and cancel the connection. If the status keeps saying 'Connecting', please repair the Pebble to the App (by forgetting the pairing on both the Pebble and the Android device).
 
-On the Pebble, navigate to the main menu and scroll down to the 'RADAR-CNS' application. Launch it with the middle button. It should say it is 'collecting...'  or 'disabled'. The Android Application should detect the Pebble immediately and respond by showing the message 'Connecting', 'Connected' and the status icon becoming a green circle. 
+On the Pebble, navigate to the main menu and scroll down to the 'RADAR-CNS' application. Launch it with the middle button. It should say it is 'collecting...'  or 'disabled'. The Android Application should detect the Pebble immediately and respond by showing the message 'Connecting', 'Connected' and the status icon becoming a green circle.
 
 Sometimes the Android application does not recognise the Pebble immediately. In this case, press the middle button on the Pebble when the RADAR-CNS Pebble app is open. The message on the Pebble should switch from 'connecting' to 'aborted' (or visa versa). This triggers the Pebble to connect to the Android application.
 Opening and closing the Android app could also allow the Pebble to connect [TODO: check this].
