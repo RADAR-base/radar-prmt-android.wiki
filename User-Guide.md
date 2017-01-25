@@ -8,7 +8,7 @@ An overview of the application user interface can be found here:
 * [Interaction fields](https://github.com/RADAR-CNS/RADAR-AndroidApplication/wiki/User-Interface-Explained#interaction-fields)
 * [Data fields](https://github.com/RADAR-CNS/RADAR-AndroidApplication/wiki/User-Interface-Explained#data-fields)
 
-# Server connection
+# Uploading records to the Kafka server
 While connected, the application sends every ten seconds all new records to the Kafka server. When the server disconnects, or the uploading of records fails, the data is cached in the application. If the server reconnects, the application will try to send all the (unsend) cached data.
 
 TODO: how much data can be cached and for how long (by default)?
