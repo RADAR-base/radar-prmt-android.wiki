@@ -5,8 +5,9 @@ When everything is set up, you can connect up to three devices to the applicatio
 # Empatica E4
 Wait until the green search icon appears in the Empatica E4 row. Then long press the button on the E4. The application should first show a message 'Connecting', which will change to 'Connected' and the search icon will change to a green circle. Finally, the temperature and acceleration measurements will appear. The heart rate measurement will appear after a few minutes.
 
-If nothing happens, please check that the Empatica E4 was indeed turned on. You can check this by short pressing the button and check whether the led blinks. If it does not, try turning it on again by long pressing the button.
-If it does blink, but no connection has been established, please turn the E4 off and on again (long press twice).
+If nothing happens, please check that the Empatica E4 was indeed turned on. You can check this by short pressing the button and check whether the led blinks. If it does not, try turning it on again by long pressing the button. If it does blink, but no connection has been established, please turn the E4 off and on again (long press twice).
+
+The Empatica E4 does not automatically reconnected when the Bluetooth connection is lost (e.g. the device goes out of range). The E4 will turn off and the application will show that the E4 is disconnected. To reestablish the connection, simply turn on the E4 when in range. Please note that you will lose the data gathered while the E4 is disconnected.
 
 # Pebble
 The RadarCNS application should already be installed on the Pebble. For instructions see [the Readme of this repository](https://github.com/RADAR-CNS/RADAR-AndroidApplication). 
