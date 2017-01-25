@@ -14,4 +14,4 @@ While connected, the application sends every ten seconds all new records to the 
 TODO: how much data can be cached and for how long (by default)?
 
 # Configuration
-See the [Readme of this repository](https://github.com/RADAR-CNS/RADAR-AndroidApplication/blob/dev/README.md).
+See the [Readme of this repository](https://github.com/RADAR-CNS/RADAR-AndroidApplication)).

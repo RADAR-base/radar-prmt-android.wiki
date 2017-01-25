@@ -1,11 +1,11 @@
 # User Interface Overview
-![Overview](https://github.com/RADAR-CNS/RADAR-AndroidApplication/blob/dev/man/E4_pebble_connected2.png)
+![Overview](images/E4_pebble_connected2.png)
 
 # Interaction fields
 There are three fields with which a user can interact with the application.
 
 ## Device key input
-![Device Key](https://github.com/RADAR-CNS/RADAR-AndroidApplication/blob/dev/man/serial_number.png)
+![Device Key](images/serial_number.png)
 For the Empatica E4 a device key can be entered to only allow connection to a specific Empatica E4. This is especially helpful if multiple E4's are being turned on at the same time, and are all searching for a connection. The key that is required, is a 6 character code written on the back of the E4 ("S/N: A00XXX").
 
 Multiple keys can be entered by separating them by a semicolon (';') or comma (','), allowing two or more E4's to connect.
@@ -14,7 +14,7 @@ Multiple keys can be entered by separating them by a semicolon (';') or comma ('
 The 'SCAN' button disconnects the current connected device and start the scan for new devices. This can be used if the wrong device was connected to the application.
 
 ## Patient id input
-![Patient id](https://github.com/RADAR-CNS/RADAR-AndroidApplication/blob/dev/man/patient_id_input.png)
+![Patient id](images/patient_id_input.png)
 In this menu, the patient or group id can be entered. This id is sent with all records produced from this application and serves to identify to which patient the data belongs.
 
 # Data fields
@@ -31,7 +31,7 @@ The battery level is shown in four stages: full, 50%, low and critical.
 This column shows how many records were sent to the server for that device, for all topics. In addition this field shows how long ago the last records were sent. By default, every ten seconds the records are sent to the server.
 
 ## Server Status
-The connection status of the server can either be connected (green), disconnected (red), uploading (arrow) or upload failing (warning sign). Besides the status, this line also shows what topic is most recently uploaded and how many records were sent or whether sending has failed (e.g. when the connection timeouts). 
+The connection status of the server can either be connected (green), disconnected (red), uploading (arrow) or upload failing (warning sign). Besides the status, this line also shows what topic is most recently uploaded and how many records were sent or whether sending has failed (e.g. when the connection timeouts).
 
 ## Firebase Status
 For the remote configuration of global parameters, a connection to Google Firebase is required. Firebase depends on Google Services and the Google Play Store. When these apps are not installed, the application will not be able to connect to Firebase and the remote configuration will not work.
