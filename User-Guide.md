@@ -5,7 +5,7 @@ An overview of how to connect devices can be found here:
 
 # Using the application
 An overview of the application user interface can be found here:
-* [User Interaction](https://github.com/RADAR-CNS/RADAR-AndroidApplication/wiki/User-Interface-Explained#interaction)
+* [Interaction fields](https://github.com/RADAR-CNS/RADAR-AndroidApplication/wiki/User-Interface-Explained#interaction-fields)
 * [Data fields](https://github.com/RADAR-CNS/RADAR-AndroidApplication/wiki/User-Interface-Explained#data-fields)
 
 # Server connection
