@@ -1,6 +1,5 @@
 # Connecting devices
-[here](https://github.com/RADAR-CNS/RADAR-AndroidApplication/wiki/Connecting-wearable-devices)
-TODO: going out of range
+An overview of how to connect devices can be found [here](https://github.com/RADAR-CNS/RADAR-AndroidApplication/wiki/Connecting-wearable-devices)
 
 # Using the application
-[here](https://github.com/RADAR-CNS/RADAR-AndroidApplication/wiki/User-Interface-Explained)
+An overview of the application user interface can be found [here](https://github.com/RADAR-CNS/RADAR-AndroidApplication/wiki/User-Interface-Explained)
