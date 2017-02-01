@@ -16,27 +16,18 @@ When the server disconnects, or the uploading of records fails, the data is cach
 # Configuration
 See the [Readme of this repository](https://github.com/RADAR-CNS/RADAR-AndroidApplication).
 
-The configurable parameters can be found in `remote_config_defaults_template.xml` and are:
+The configurable parameters can be found in [`remote_config_defaults_template.xml`](https://github.com/RADAR-CNS/RADAR-AndroidApplication/blob/dev/app/src/main/res/xml/remote_config_defaults_template.xml) and are:
 
 | Parameter        | Description           | Default  |
-| ------------- |:-------------| -----:|
+| ------------- |:-------------| :-----|
 | empatica_api_key     | You personal API key, retrievable from the Empatica Developer Area | |
 | kafka_rest_proxy_url      | URL where your instance of Kafka is running      |   |
 | schema_registry_url |   URL where your schema registry is running   |     |
 | default_group_id |   Group/User identifier used by default   |     |
 | device_data_retention_ms |   Cached data older than this will be cleaned   |  24 hours   |
-| ui_refresh_rate_millis |   Number of seconds between User Interface refreshes   |   250 milliseconds (4Hz)  |
-| kafka_records_send_limit |   abcdef   |     |
+| ui_refresh_rate_millis |   Number of seconds between User Interface updates   |   250 milliseconds (4Hz)  |
+| kafka_records_send_limit |   Number of records to send per batch   |  1000 records   |
+| kafka_upload_rate |   Number of seconds between successive uploads to Kafka   |  10 seconds   |
+| kafka_clean_rate |   Period for cleaning the cache   |   1 hour  |
+| sender_connection_timeout |   Number of seconds after which the send request times out   |   20 seconds  |
 
-  *
-  * Number of records to send per batch
-  * Default: 1000 records
-* kafka_upload_rate
-  * Number of seconds between successive uploads to Kafka
-  * Default: 10 seconds
-* kafka_clean_rate
-  * Period for cleaning the cache
-  * Default: 1 hour
-* sender_connection_timeout
-  * Number of seconds after which the send request times out
-  * Default: 20 seconds
