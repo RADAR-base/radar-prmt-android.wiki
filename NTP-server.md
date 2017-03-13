@@ -48,9 +48,7 @@ gzip ramdisk.cpio
 # combine the ramdisk and the kernel into a complete boot image again
 # the arguments for mkbootimg are copied from the output of boot-extract (see sample below), with hexadecimal addresses converted into decimal offsets, relative to base address 0
 #
-mkbootimg --base 0 --kernel zImage --ramdisk ramdisk.cpio.gz --pagesize 2048 --kernel_offset 2223013888 --ramdisk_offset 2239758336 --second_offset 2238709760 --tags_offset 2222981376 \
-          --cmdline 'console=ttymxc0,115200 init=/init vmalloc=256M androidboot.console=ttymxc0 consoleblank=0 androidboot.hardware=freescale cma=128M androidboot.selinux=disabled 
-                     androidboot.dm_verity=disabled no_console_suspend uart_from_osc clk_ignore_unused'   -o boot_new.img
+mkbootimg --base 0 --kernel zImage --ramdisk ramdisk.cpio.gz --pagesize 2048 --kernel_offset 2223013888 --ramdisk_offset 2239758336 --second_offset 2238709760 --tags_offset 2222981376 --cmdline 'console=ttymxc0,115200 init=/init vmalloc=256M androidboot.console=ttymxc0 consoleblank=0 androidboot.hardware=freescale cma=128M androidboot.selinux=disabled androidboot.dm_verity=disabled no_console_suspend uart_from_osc clk_ignore_unused' -o boot_new.img
 
 # transfer the new boot image to the Udoo Neo and write it to the boot partition
 adb -d push boot_new.img /data/transfer/boot_new.img
@@ -63,6 +61,8 @@ rm /data/transfer/boot_old.img
 rm /data/transfer/boot_new.img
 rmdir /data/transfer
 sync
+exit
+exit
 ```
 
 Now reboot the Udoo Neo, automatically using the new boot image. If booting fails, it's still possible to write back the old boot image by connecting the microSD-card of the Udoo Neo *to the host system* and running a command similar to the following there:
