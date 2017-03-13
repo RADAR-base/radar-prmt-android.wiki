@@ -95,3 +95,5 @@ These notes are based on a [set of slides](http://www.slideshare.net/chrissimmon
 
 ### Note
 If you are using `adb` over wifi, remove all `-d` from `adb` commands. Before applying this wiki, please verify what devices are connected to your `adb` server using `adb devices`.
+
+If booting from the `boot_old.img` as well as form the `boot_new.img` are failing, you can always download the current UDOO Android distribution from the [UDOO website](http://www.udoo.org/downloads/) and follow this [wiki](https://github.com/RADAR-CNS/RADAR-AndroidApplication/wiki/Android-Installation) to install it.
