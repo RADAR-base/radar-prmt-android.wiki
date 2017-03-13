@@ -91,3 +91,7 @@ Boot header
 
 
 These notes are based on a [set of slides](http://www.slideshare.net/chrissimmonds/android-bootslides20).
+
+
+### Note
+If you are using `adb` over wifi, remove all `-d` from `adb` commands. Before applying this wiki, please verify what devices are connected to your `adb` server using `adb devices`.
