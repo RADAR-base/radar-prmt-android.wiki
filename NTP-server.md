@@ -1,4 +1,4 @@
-The [UDOO standard image](Android Installation) comes with ntpd installed. To synchronise the time of Android once, run
+The [[UDOO standard image|Android Installation]] comes with ntpd installed. To synchronise the time of Android once, run
 ```shell
 su
 /system/xbin/ntpd -n -p 0.pool.ntp.org -p 1.pool.ntp.org -p 2.pool.ntp.org -p 3.pool.ntp.org
