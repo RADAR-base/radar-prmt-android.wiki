@@ -1,3 +1,15 @@
+# Installation from Google Playstore
+![Login Screen](images/Login_Screen.png)
+
+
+# QR Scan Login
+A QR Code is provided for the participant to authenticate the app as a RADAR data source
+![QR Code Scanning](images/scan_QR.png)
+
+
+# Password Login
+Alternatively a password may be used to login to the application.
+
 # User Interface Overview
 ![Overview](images/E4_pebble_connected2.png)
 
